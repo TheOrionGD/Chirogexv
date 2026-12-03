@@ -1,8 +1,8 @@
 <#
 .SYNOPSIS
-    Starts the Chiravox System (Backend + Served Frontend).
+    Starts the Chirogexv System (Backend + Served Frontend).
 .DESCRIPTION
-    This script launches the Chiravox Python backend with the --all flag, which
+    This script launches the Chirogexv Python backend with the --all flag, which
     starts the Gesture Tracking Engine, Voice Command Engine, and FastAPI GUI server.
     The GUI server automatically mounts the built React frontend at http://localhost:8000.
 #>
@@ -10,7 +10,7 @@
 $ProjectRoot = $PSScriptRoot
 
 Write-Host "==========================================" -ForegroundColor Cyan
-Write-Host "      Starting CHIRAVOX System              " -ForegroundColor Cyan
+Write-Host "      Starting CHIROGEXV System              " -ForegroundColor Cyan
 Write-Host "==========================================" -ForegroundColor Cyan
 
 # Check if python is available
@@ -35,7 +35,7 @@ if (-not (Test-Path $FrontendDir)) {
     exit 1
 }
 
-Write-Host "Booting up Chiravox Services..." -ForegroundColor Yellow
+Write-Host "Booting up Chirogexv Services..." -ForegroundColor Yellow
 
 # Start Frontend in a separate window
 Write-Host "Starting React Frontend Dev Server (npm run dev)..." -ForegroundColor Cyan

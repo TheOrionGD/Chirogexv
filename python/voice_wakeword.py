@@ -45,7 +45,7 @@ def activate():
 
     system_active = True
 
-    print("CHIRAVOX ACTIVE")
+    print("CHIROGEXV ACTIVE")
 
     # Example:
     # requests.post("http://localhost:8000/activate")

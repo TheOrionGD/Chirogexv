@@ -2,7 +2,7 @@ import { useState, useEffect, useRef, useCallback } from 'react';
 import './VoiceController.css';
 
 /**
- * CHIRAVOX PROJECT FILE: gui/src/components/VoiceController.jsx
+ * CHIROGEXV PROJECT FILE: gui/src/components/VoiceController.jsx
  *
  * Voice Command Engine Interface
  * ─────────────────────────────
@@ -24,9 +24,9 @@ const WS_URL = 'ws://localhost:8000/voice/stream';
 const fmt = () => new Date().toLocaleTimeString('en-GB');
 
 const VoiceController = ({ showToast, showBackendAlert }) => {
-  const [wakeword, setWakeword]         = useState('CHIRAVOX');
+  const [wakeword, setWakeword]         = useState('CHIROGEXV');
   const [editingWw, setEditingWw]       = useState(false);
-  const [draftWw, setDraftWw]           = useState('CHIRAVOX');
+  const [draftWw, setDraftWw]           = useState('CHIROGEXV');
   const [micState, setMicState]         = useState('standby'); // 'standby' | 'listening' | 'wakeword'
   const [transcript, setTranscript]     = useState('');
   const [commandHistory, setCommandHistory] = useState([]);
@@ -305,7 +305,7 @@ const VoiceController = ({ showToast, showBackendAlert }) => {
                     className="form-input"
                     value={draftWw}
                     onChange={e => setDraftWw(e.target.value.toUpperCase())}
-                    placeholder="e.g. CHIRAVOX"
+                    placeholder="e.g. CHIROGEXV"
                     maxLength={20}
                     onKeyDown={e => e.key === 'Enter' && saveWakeword()}
                     autoFocus
