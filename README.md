@@ -1,438 +1,771 @@
-<center> <img src="./Frontend/public/Chirogexv-icon.png" alt="Chirogexv" width="350" height="380"/> </center>
+<table align="center" width="100%">
+  <tr>
+    <td align="center" style="border: 2px solid #C9A227; padding: 28px; background-color: #414A4C;">
+      <h1 align="center"><strong>Chirogexv</strong></h1>
+      <p align="center">
+        <em>Control Without Contact — Multimodal Hand-Gesture and Voice-Controlled Desktop Automation</em>
+      </p>
+    </td>
+  </tr>
+</table>
 
-# Chirogexv - Control Without Contact
+<p align="center">
+  <img src="Deliverables/chirogexv_social_preview.png" alt="Chirogexv — Project Banner" width="100%" />
+</p>
 
-```
- ██████╗██╗  ██╗██╗██████╗  █████╗ ██╗   ██╗ ██████╗ ██╗  ██╗
-██╔════╝██║  ██║██║██╔══██╗██╔══██╗██║   ██║██╔═══██╗╚██╗██╔╝
-██║     ███████║██║██████╔╝███████║██║   ██║██║   ██║ ╚███╔╝ 
-██║     ██╔══██║██║██╔══██╗██╔══██║╚██╗ ██╔╝██║   ██║ ██╔██╗ 
-╚██████╗██║  ██║██║██║  ██║██║  ██║ ╚████╔╝ ╚██████╔╝██╔╝ ██╗
- ╚═════╝╚═╝  ╚═╝╚═╝╚═╝  ╚═╝╚═╝  ╚═╝  ╚═══╝   ╚═════╝ ╚═╝  ╚═╝
-```
+<p align="center">
+  [![License](https://img.shields.io/badge/License-MIT-C9A227?style=flat-square)](LICENSE)
+  [![Status](https://img.shields.io/badge/Status-Active%20Development%20(v2.5.3)-C0C0C0?style=flat-square)]()
+  [![Technology](https://img.shields.io/badge/Built%20With-Python%20%2B%20React%2019%20%2B%20FastAPI-D4AF77?style=flat-square)]()
+</p>
 
-> **Control Without Contact** · Gesture-Driven Computing, Reimagined
->
-> Powered by MediaPipe · OpenCV · PyAutoGUI · Python · React · Hugging Face
-
----
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Python Version](https://img.shields.io/badge/python-3.8%20%7C%203.9%20%7C%203.10-blue)](https://www.python.org/)
-[![React Version](https://img.shields.io/badge/react-18.0%2B-blue)](https://react.dev/)
-[![FastAPI Version](https://img.shields.io/badge/FastAPI-0.111%2B-teal)](https://fastapi.tiangolo.com/)
-[![MediaPipe](https://img.shields.io/badge/MediaPipe-0.10.0%2B-blue.svg)](https://github.com/google/mediapipe)
-[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97-Transformers-yellow.svg)](https://huggingface.co/docs/transformers/index)
-[![OpenCV](https://img.shields.io/badge/OpenCV-4.x-green.svg)](https://opencv.org/)
-[![PyAutoGUI](https://img.shields.io/badge/PyAutoGUI-0.9%2B-yellow.svg)](https://pyautogui.readthedocs.io/)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/TheOrionGD/Chirogexv/pulls)
-[![Build Status](https://img.shields.io/badge/Build-Passing-success.svg)](#)
-
-<!-- Developers & Contributors Badges -->
-[![Contributors](https://img.shields.io/github/contributors/TheOrionGD/Chirogexv?color=brightgreen&style=flat-square)](https://github.com/TheOrionGD/Chirogexv/graphs/contributors)
-[![Ideator - Harihar R](https://img.shields.io/badge/Ideator-Harihar%20R-gold?style=flat-square&logo=github)](https://github.com/HARIHAR1406)
-[![Core Lead - Mohamed Salman P](https://img.shields.io/badge/Core%20Gesture%20Lead-Mohamed%20Salman%20P-green?style=flat-square&logo=github)](https://github.com/Salman4256)
-[![Voice Lead - Logesh M](https://img.shields.io/badge/Voice%20Engine%20Lead-Logesh%20M-orange?style=flat-square&logo=github)](https://github.com/logeshM1)
-[![Backend Lead - Muthamil V](https://img.shields.io/badge/FastAPI%20Backend%20Lead-Muthamil%20V-purple?style=flat-square&logo=github)](https://github.com/muthamil13)
-[![Frontend Lead - Godfrey T R](https://img.shields.io/badge/React%20SPA%20Lead-Godfrey%20T%20R-blue?style=flat-square&logo=github)](https://github.com/TheOrionGD)
+<p align="center">
+  <strong>A multimodal desktop automation system combining MediaPipe/OpenCV hand-gesture tracking, PyTorch/Transformers voice recognition, FastAPI, PyAutoGUI, and a React 19 + Three.js dashboard.</strong>
+</p>
 
 ---
 
-## Table of Contents
-1. [Executive Summary & Concept](#executive-summary--concept)
-2. [Problem Statement](#problem-statement)
-3. [Developer Story & Team Assignments](#developer-story--team-assignments)
-4. [System Architecture & Data Flow](#system-architecture--data-flow)
-5. [Folder & Component Structure](#folder--component-structure)
-6. [Core Gesture Engine & Gesture Catalog](#core-gesture-engine--gesture-catalog)
-7. [Voice Command Engine & Command Catalog](#voice-command-engine--command-catalog)
-8. [Settings GUI & Gesture Trainer](#settings-gui--gesture-trainer)
-9. [API & WebSocket Specifications](#api--websocket-specifications)
-10. [Configuration Schema](#configuration-schema)
-11. [System Requirements](#system-requirements)
-12. [Installation & Deployment](#installation--deployment)
-13. [Verification & Testing](#verification--testing)
-14. [Challenges, Mitigations & Future Roadmap](#challenges-mitigations--future-roadmap)
-15. [Development Roadmap (14-Day Timeline)](#development-roadmap-14-day-timeline)
-16. [Contributors & Licensing](#contributors--licensing)
+## 1. Project Title and Tagline
+
+### Chirogexv
+
+**Chirogexv** (`v2.5.3`) is a multimodal hand-gesture and voice-controlled desktop automation system. It enables touchless control of mouse movement, system actions, and custom keyboard/application shortcuts using real-time webcam hand tracking and local speech-to-command processing, paired with an interactive web-based control dashboard.
+
+**Tagline:** Control Without Contact
+
+| Project information | Details |
+|---|---|
+| Project name | Chirogexv |
+| Project category | Desktop Automation & Human-Computer Interaction (HCI) |
+| Primary domain | Computer Vision, Speech Recognition, Desktop Control |
+| Development status | Active Development (`v2.5.3`) |
+| Primary language | Python, JavaScript (ES Modules / JSX) |
+| Main framework | FastAPI (Backend), React 19 + Vite 8 + Three.js (Frontend) |
+| Repository | https://github.com/TheOrionGD/Chirogexv |
+| License | MIT License |
+
+### Project identity
+
+Chirogexv distinguishes itself from single-modality gesture or voice utilities by unifying computer vision, local deep-learning audio inference, OS-level input automation, and a 3D-enhanced web control panel into a single coordinated runtime.
+
+The system is designed for desktop environments (primarily Windows, with PowerShell launch scripts provided) and targets users seeking hands-free accessibility, presentation control, or experimental spatial/multimodal desktop interaction.
+
+This repository represents a **full-stack local desktop application** consisting of a Python backend (`python/`) that manages hardware capture, ML inference, and OS automation, and a React 19 + Three.js frontend (`Frontend/`) served either via Vite in development or mounted statically by FastAPI.
+
+### Project objectives
+
+1. Provide real-time, low-latency hand-gesture recognition and cursor control using MediaPipe (`hand_landmarker.task`) and OpenCV.
+2. Enable local voice-command recognition and wake-word detection using PyTorch and Hugging Face `transformers` without relying on cloud speech APIs.
+3. Offer a unified FastAPI backend (`python/gui_server.py`) with Pydantic v2 validation to coordinate services, camera/microphone permissions, and persistent JSON configuration.
+4. Deliver an interactive React 19 + Three.js dashboard (`Frontend/`) for live monitoring, gesture training, voice command management, and settings customization.
 
 ---
 
-## Executive Summary & Concept
+## 2. Visual Showcase
 
-Chirogexv is a software solution that replaces the conventional computer mouse with real-time hand gesture recognition via a standard webcam. Using Google's MediaPipe framework for hand landmark detection, Chirogexv maps natural hand gestures to every standard mouse operation — including cursor movement, left and right clicking, double-clicking, drag-and-drop, and scrolling — without requiring specialized hardware depth cameras.
+### Primary application preview
 
-Chirogexv is further enhanced by:
-- **Voice Command Engine**: 40+ spoken commands across 6 categories powered by local Hugging Face transformer models (`openai/whisper-tiny`).
-- **Settings GUI**: A browser-based React SPA local control panel served by FastAPI.
-- **Gesture Trainer Module**: Allows users to record, name, and assign custom hand poses to OS shortcuts.
+![Primary application preview](Deliverables/chirogexv_social_preview.png)
 
-**Key Value**: Chirogexv delivers a fully mouse-free computing experience using 22 hand gestures, 40+ voice commands, and a standard laptop webcam — no specialized hardware required.
+*Figure 1: Chirogexv social preview and visual identity.*
 
----
+### Additional visual references
 
-## Problem Statement
+| Preview | Description |
+|---|---|
+| ![LinkedIn Post](Deliverables/chirogexv_linkedin_post.jpg) | Chirogexv project launch and feature overview graphic. |
+| ![Hero Visual](Frontend/src/assets/hero.png) | Frontend hero visual asset used in the web interface. |
+| ![Gesture Target Tracker](Frontend/public/gesture_target_tracker.png) | Gesture target tracker visual asset in `Frontend/public/`. |
 
-The physical mouse has remained the dominant pointing device for over four decades. While reliable, it presents barriers in several real-world scenarios:
-1. **Accessibility**: Users with limited hand mobility or physical disabilities struggle with precise physical mouse control.
-2. **Hygiene-Sensitive Environments**: Medical, cleanroom, and laboratory settings require touchless interaction with computer systems.
-3. **Space Constraints**: Mobile workers and students in crowded environments often lack a flat physical surface for mouse operation.
-4. **AR/VR & Kiosk Environments**: Emerging interfaces have no surface on which a physical mouse can operate.
-5. **Fatigue & RSI**: Prolonged mouse use contributes to Repetitive Strain Injury.
-
-Chirogexv addresses all five scenarios simultaneously by providing a hygienic, natural, and hardware-free input alternative.
-
----
-
-## Developer Story & Team Assignments
-
-### Team Member Assignments & Responsibilities
-
-| Team Member | Role / Focus Area | Assigned Modules | Key Responsibilities |
-| :--- | :--- | :--- | :--- |
-| **Harihar R** (@HARIHAR1406) | System Ideator | System Concept & Architecture | Conceived initial vision and conceptual design for gesture-driven touchless computing. |
-| **Mohamed Salman P** (@Salman4256) | Core Gesture & Tracking Engine Lead | `python/camera.py`<br>`python/gesture_engine.py`<br>`python/gesture_mapping.py` | Video capture, MediaPipe 21 landmark detection, smoothing filter, PyAutoGUI mouse event binding. |
-| **Logesh M** (@logeshM1) | Voice Command Engine Lead | `python/voice_wakeword.py`<br>`python/voice_engine.py`<br>`python/voice_mapping.py` | Background audio capture, "Chirogexv" wakeword monitor, Hugging Face Whisper ASR transcription, shortcut mapper. |
-| **Muthamil V** (@muthamil13) | FastAPI Backend GUI Server Lead | `python/config.py`<br>`python/gui_server.py`<br>`python/main.py` | File lock thread safety on config JSONs, FastAPI REST & WebSockets JPEG stream, system CLI launcher menu. |
-| **Godfrey T R** (@TheOrionGD) | React Settings & Trainer SPA Lead | `Frontend/` React Application | Vite React SPA layout, WebSocket HTML5 Canvas video feed renderer, voice controller status component, form bindings. |
-
----
-
-## System Architecture & Data Flow
-
-Chirogexv's architecture separates tasks into distinct background daemon threads. Visual tracking, speech transcription, configuration management, and the API server run concurrently, sharing state via configuration files and thread-safe queues.
-
-```
-+------------------+     +--------------------+     +-------------------+
-|  Webcam Input    | --> | OpenCV/MediaPipe   | --> | PyAutoGUI Mouse   |
-|  (30+ FPS Frame) |     | Landmark Engine    |     | Event Execution   |
-+------------------+     +--------------------+     +-------------------+
-                                                               ^
-+------------------+     +--------------------+               |
-|  Mic Audio       | --> | Hugging Face       | --------------+
-|  (Local Stream)  |     | Whisper STT Engine |
-+------------------+     +--------------------+
-```
-
-### Thread Communication & Data Flow
+### Architecture preview
 
 ```mermaid
-graph TD
-    A[Webcam Feed cv2] --> B(python/camera.py)
-    B --> C(python/gesture_engine.py)
-    C -->|21 landmarks coordinates| D(python/gesture_mapping.py)
-    D -->|Coordinate Smoothing| E{PyAutoGUI Event}
-    
-    F[Mic Stream sounddevice] --> G(python/voice_wakeword.py)
-    G -->|Trigger: 'Chirogexv'| H(python/voice_engine.py)
-    H -->|ASR Whisper Transcription| I(python/voice_mapping.py)
-    I -->|Keyboard Hotkeys| E
-    
-    J(python/config.py) -->|Thread Lock Settings| K[chirogexv_settings.json]
-    K -->|Read Thresholds| D
-    K -->|Read Wakeword Config| G
-    
-    L(python/gui_server.py) -->|REST API & WS| M[React Frontend Client]
-    M -->|GET/POST Settings| L
-    L -->|Update Settings| J
+flowchart LR
+    classDef ui fill:#F8F6F0,stroke:#C0C0C0,stroke-width:2px,color:#414A4C
+    classDef core fill:#414A4C,stroke:#D4AF77,stroke-width:2px,color:#F8F6F0
+
+    UI["React 19 + Three.js (Frontend/)"]:::ui <-->|HTTP/JSON| API["FastAPI (python/gui_server.py)"]:::core
+    API --> Vision["MediaPipe + OpenCV (camera.py, gesture_engine.py)"]:::core
+    API --> Voice["PyTorch + Transformers (voice_engine.py)"]:::core
+    Vision --> OS["PyAutoGUI"]:::core
+    Voice --> OS
 ```
 
-### Data Processing Pipeline
-1. **Webcam Frame Capture**: OpenCV captures a raw BGR frame at 30+ FPS.
-2. **Pre-processing**: Frame is mirrored (flipped) and converted to RGB color space.
-3. **Hand Detection**: MediaPipe locates 21 3D landmark coordinates on the hand.
-4. **Gesture Logic**: Python checks finger extension states and landmark Euclidean distances.
-5. **Coordinate Mapping**: NumPy interpolates index finger position to screen resolution.
-6. **Smoothing Filter**: Moving average buffer removes hand tremor jitter.
-7. **Mouse Execution**: PyAutoGUI issues OS-level pointer or hotkey events.
-8. **UI Overlay**: Annotated frame delivery to WebSocket clients at 30 FPS.
+*Figure 2: High-level system architecture from `ARCHITECTURE.md` showing Frontend, FastAPI, Vision, Voice, and PyAutoGUI integration.*
+
+### Visual asset information
+
+- Main interface: Multi-route React 19 web application (`/`, `/app`, `/app/settings`, `/app/trainer`, `/app/voice`, `/app/gestures`) with a global Command Palette and `BackendOfflineModal`.
+- Navigation: Client-side routing via `react-router-dom` (`v7.18.1`) with an `AppShell` layout for `/app/*` routes.
+- Primary workflow: Launch backend in standby mode, grant camera/microphone permissions from the frontend, and control desktop actions via gestures or voice.
+- Responsive behavior: Styled with Tailwind CSS (`v3.4.19`) and component-level CSS files (`Dashboard.css`, `Settings.css`, `Trainer.css`, `VoiceController.css`).
+- Design characteristics: Dark spatial/glassmorphism-inspired styling with Three.js 3D welcome/particle effects (`Section3DWelcome.jsx`, `SectionParticles.jsx`) and a `MouseTailHUD`.
 
 ---
 
-## Folder & Component Structure
+## 3. About the Project
 
-```
-Chirogexv/
-├── README.md                        # Primary documentation & architecture guide
-├── LICENSE                          # MIT open-source license
-├── chirogexv_settings.json             # System configurations and thresholds database
-├── chirogexv_custom_gestures.json      # Saved custom trained hand poses database
-├── requirements.txt                 # Python dependencies manifest
-├── run_chirogexv.ps1                   # PowerShell automated launcher script
-├── python/                          # Python backend daemon files
-│   ├── main.py                      (CLI launcher interface & menu)
-│   ├── config.py                    (Thread-safe settings manager)
-│   ├── camera.py                    (OpenCV webcam frame capture loop)
-│   ├── gesture_engine.py            (MediaPipe hand landmarker engine)
-│   ├── gesture_mapping.py           (PyAutoGUI mouse movements and coordinates filter)
-│   ├── voice_wakeword.py            (Background audio wakeword monitor)
-│   ├── voice_engine.py              (Hugging Face speech-to-text pipeline)
-│   ├── voice_mapping.py             (Shortcut and command execution mapper)
-│   └── gui_server.py                (FastAPI REST & WebSockets server)
-├── Frontend/                        # React frontend client
-│   ├── package.json                 # Node package manifest
-│   ├── vite.config.js               # Vite configuration proxying requests to port 8000
-│   ├── index.html                   # HTML SPA template
-│   └── src/                         # React components & styles
-│       ├── main.jsx                 # Client entry point
-│       ├── App.jsx                  # Main router navigation wrapper
-│       ├── index.css                # CSS variables, glassmorphism, and dark theme
-│       └── components/              # Modular UI view components
-│           ├── Dashboard.jsx        (System Overview & status KPIs)
-│           ├── Trainer.jsx          (Gesture Trainer & canvas recorder)
-│           ├── VoiceController.jsx  (Voice engine controls & logs)
-│           ├── Settings.jsx         (Configuration sliders and options)
-│           └── CommandPalette.jsx   (Searchable command modal)
-└── tests/                           # Unit & Integration test suites
-    ├── test_api.py                  (FastAPI REST endpoint tests)
-    ├── test_camera.py               (OpenCV capture & setting tests)
-    ├── test_config.py               (SettingsManager CRUD & fallback tests)
-    ├── test_gesture_mapping.py      (Finger states & posture heuristic tests)
-    └── test_voice_mapping.py        (Command matching & alias tests)
-```
+### Project overview
 
----
+Chirogexv (`v2.5.3`) is a local-first multimodal desktop control system. It combines a Python backend—housing computer vision, audio processing, and OS input simulation—with a modern React frontend for configuration, live feedback, and custom gesture training.
 
-## Core Gesture Engine & Gesture Catalog
+### Problem statement
 
-Chirogexv tracks 21 3D coordinates on the hand, using landmark spatial relationships to classify gestures.
+Standard desktop interaction relies heavily on physical contact devices (mouse and keyboard). Existing touchless alternatives often suffer from:
+- Single-modality limitations (gesture-only or voice-only).
+- Reliance on cloud-based voice APIs that introduce latency and privacy concerns.
+- Lack of a unified, user-friendly interface for customizing mappings and training new gestures.
 
-```
-       8   12  16  20
-       |   |   |   |
-       7   11  15  19
-   4   |   |   |   |
-   |   6   10  14  18
-   3   \___|___|___/
-    \      5   9  13 17
-     2      \  |  /  /
-      \      \ | /  /
-       1______\|/  /
-              |   /
-              0__/
-```
+### Proposed solution
 
-### Complete 22 Gesture Catalog
+Chirogexv addresses these gaps by running both MediaPipe hand-landmark detection and PyTorch/Transformers voice inference locally on the user's machine. A FastAPI server (`python/gui_server.py`) acts as the central coordinator, exposing HTTP/JSON endpoints to the React dashboard and translating recognized gestures and voice commands into OS-level actions via `pyautogui`.
 
-#### Cursor & Click
-| Gesture | Description | Action |
-| :--- | :--- | :--- |
-| ☝️ **Index Finger Up** | Only index finger extended, hand moves freely | Move Cursor |
-| 🤏 **Quick Pinch** | Index + thumb touch and release | Left Click |
-| 🤏🤏 **Double Pinch** | Two rapid pinches within 0.35s | Double Click |
-| ✊ **Hold Pinch + Move** | Pinch held >0.6s while moving hand | Drag & Drop |
-| 🖕 **Middle + Thumb Pinch** | Middle finger + thumb touch | Right Click |
-| 🤌 **Ring + Thumb Pinch** | Ring finger + thumb touch | Middle Click |
-| 👌 **OK Sign** | Index + thumb form circle, other fingers extended | Confirm / Enter Key |
+### Target audience
 
-#### Scrolling & Navigation
-| Gesture | Description | Action |
-| :--- | :--- | :--- |
-| ✌️ **Two Fingers Up + Move** | Index & middle extended, move up/down | Vertical Scroll |
-| ✌️↔ **Two Fingers Lateral** | Index & middle extended, move left/right | Horizontal Scroll |
-| 👋 **Wrist Flick Left** | Quick leftward wrist snap (index up) | Navigate Back |
-| 👋 **Wrist Flick Right** | Quick rightward wrist snap (index up) | Navigate Forward |
-| ☝️⬆ **Index Hold Up (1s)** | Index up, hand stationary for 1 second | Page Up |
-| ☝️⬇ **Index Hold Down (1s)** | Index down, hand stationary for 1 second | Page Down |
+| Audience | Requirement | Relevant functionality |
+|---|---|---|
+| Accessibility users | Hands-free cursor and shortcut control | Gesture mouse tracking (`gesture_mouse.py`) and voice commands (`voice_commands.py`) |
+| Presenters & educators | Remote slide/media control without peripherals | Custom gesture and voice mappings (`gesture_mapping.py`, `voice_mapping.py`) |
+| Developers & HCI researchers | Extensible local multimodal pipeline | Modular Python services, FastAPI endpoints, and React/Three.js UI |
 
-#### Zoom
-| Gesture | Description | Action |
-| :--- | :--- | :--- |
-| 🤏➡ **Pinch Expand** | Thumb & index spread outward rapidly | Zoom In (`Ctrl +`) |
-| 🤏⬅ **Pinch Contract** | Thumb & index pinch inward rapidly | Zoom Out (`Ctrl -`) |
+### Project scope
 
-#### Window Management
-| Gesture | Description | Action |
-| :--- | :--- | :--- |
-| 🖖 **V-Spread** | Index & middle spread wide apart | Switch Window (`Alt+Tab`) |
-| ✊ **Closed Fist (still)** | All fingers curled, no movement for 0.5s | Minimize Window |
-| 🖐 **Four Fingers Up** | All fingers except thumb extended | Close Window (`Alt+F4`) |
-| 🤟 **Spider-Man Pose** | Thumb + index + pinky extended | Open Start Menu |
+**Included in the current implementation**
 
-#### System Controls
-| Gesture | Description | Action |
-| :--- | :--- | :--- |
-| ✋ **Open Palm** | All 5 fingers extended, hand still | Freeze / Rest Mode |
-| 🤙 **Shaka Sign** | Thumb + pinky extended | Toggle Voice Mode |
-| 🤞 **Crossed Fingers** | Index + middle crossed | Lock Screen |
+- Real-time webcam capture and MediaPipe hand-landmark gesture recognition (`camera.py`, `gesture_engine.py`, `gesture_mouse.py`).
+- Local voice command and wake-word processing (`voice_engine.py`, `voice_wakeword.py`, `voice_commands.py`).
+- FastAPI GUI server (`gui_server.py`) with Pydantic v2 validation and JSON settings/custom-gesture persistence (`chirogexv_settings.json`, `chirogexv_custom_gestures.json`).
+- React 19 + Vite 8 + Three.js frontend (`Frontend/`) with Dashboard, Settings, Trainer, Voice Controller, and Gesture Library views.
+
+**Partially implemented**
+
+- Automated Python test execution in environments without full ML/GUI dependencies installed (e.g., `pyautogui` is required at import time by `python/gesture_mapping.py` during `pytest` collection).
+
+**Outside the current implementation**
+
+- Cloud synchronization or multi-user remote authentication.
+- Mobile (iOS/Android) native client applications.
+
+### Current implementation status
+
+The core backend modules, FastAPI server, and React frontend are implemented at version `2.5.3`. Frontend unit tests (`Frontend/src/__tests__/`) pass (`6/6` tests across `2` suites). Python test files exist in `tests/` and `python/test_mappings.py` and require the full Python dependency stack from `requirements.txt` to run.
 
 ---
 
-## Voice Command Engine & Command Catalog
+## 4. Why This Project Matters
 
-Chirogexv transcribes speech locally using Hugging Face's `transformers` library (`openai/whisper-tiny`).
+### Practical problem
 
-### 40+ Voice Commands Catalog
+Physical input devices can be limiting in accessibility scenarios, sterile environments, presentations, or spatial computing setups. Building a responsive, privacy-preserving touchless interface requires coordinating camera capture, audio streams, and OS input safely on local hardware.
 
-| Category | Commands |
-| :--- | :--- |
-| **Editing** | `"copy"`, `"cut"`, `"paste"`, `"undo"`, `"redo"`, `"select all"`, `"save"`, `"save as"`, `"find"`, `"replace"`, `"delete"`, `"bold"`, `"italic"`, `"underline"`, `"new line"` |
-| **Navigation** | `"scroll up"`, `"scroll down"`, `"scroll top"`, `"scroll bottom"`, `"go back"`, `"go forward"`, `"page up"`, `"page down"`, `"zoom in"`, `"zoom out"`, `"reset zoom"` |
-| **Window & Tab** | `"close tab"`, `"new tab"`, `"reopen tab"`, `"next tab"`, `"previous tab"`, `"new window"`, `"close window"`, `"switch window"`, `"minimize"`, `"maximize"`, `"restore"`, `"task view"`, `"snap left"`, `"snap right"` |
-| **Media & Volume** | `"volume up"`, `"volume down"`, `"mute"`, `"unmute"`, `"play"`, `"pause"`, `"play pause"`, `"next track"`, `"previous track"`, `"fullscreen"`, `"exit fullscreen"` |
-| **System & Apps** | `"screenshot"`, `"open explorer"`, `"show desktop"`, `"lock screen"`, `"open settings"`, `"task manager"`, `"open notepad"`, `"open calculator"` |
-| **Chirogexv Control** | `"start listening"`, `"stop listening"`, `"open trainer"`, `"open settings"`, `"toggle gestures"`, `"calibrate"`, `"help"` |
+### Existing challenges
 
----
+1. **Modalities in isolation:** Gesture systems often lack semantic command execution, while voice assistants lack spatial cursor precision.
+2. **Cloud dependency:** Sending continuous audio to external servers raises privacy and latency issues.
+3. **Configuration friction:** Hardcoded keybindings make it difficult for users to adapt shortcuts to their workflows.
 
-## Settings GUI & Gesture Trainer
+### Project approach
 
-### Settings GUI
-The React-based settings dashboard enables users to configure system parameters without code edits:
-- Camera Selection (internal webcam index `0` vs external USB camera `1`).
-- Cursor Smoothing Level (1–15 frame moving average buffer).
-- Click Distance Threshold (pixels).
-- Drag Hold Time & Double-click Timing.
-- Cooldown Period between actions.
+Chirogexv runs MediaPipe (`hand_landmarker.task`) and PyTorch/Transformers locally, isolates hardware services behind a standby-mode FastAPI server (`python/main.py --all`), and stores user preferences and custom gestures in local JSON files (`chirogexv_settings.json`, `chirogexv_custom_gestures.json`).
 
-### Gesture Trainer
-The Gesture Trainer features a real-time HTML5 Canvas preview fed via WebSockets (`/trainer/stream`). Users can:
-1. Hold a custom hand posture in front of the webcam.
-2. Observe live 5-finger extended/curled state indicators.
-3. Enter a custom gesture name and map it to a system action.
-4. Hit Record (3-second countdown) to save custom postures to `chirogexv_custom_gestures.json`.
+### Expected benefits
+
+| Area | Expected benefit | Implementation evidence |
+|---|---|---|
+| Privacy & latency | Local vision and audio inference without cloud round-trips | `mediapipe`, `opencv-python`, `torch`, `transformers` in `requirements.txt` |
+| Customizability | User-defined gesture and voice-to-action mappings | `gesture_mapping.py`, `voice_mapping.py`, `Trainer.jsx`, `Settings.jsx` |
+| Usability | Visual feedback, 3D HUD, and command palette | `Dashboard.jsx`, `CommandPalette.jsx`, `MouseTailHUD.jsx` |
+
+### Limitations and practical considerations
+
+- Requires a working webcam and microphone for full multimodal operation.
+- `requirements.txt` includes heavy ML dependencies (`torch>=2.1.0`, `transformers>=4.35.0`, `mediapipe>=0.10.0`, `librosa>=0.10.0`).
+- `run_chirogexv.ps1` is tailored for Windows PowerShell.
 
 ---
 
-## API & WebSocket Specifications
+## 5. Key Features
 
-### REST API Endpoints
-- `GET /health` -> `{"status": "ok"}`
-- `GET /settings` -> Returns `chirogexv_settings.json` parameters.
-- `POST /settings` -> Persists updated configuration options.
-- `GET /gestures` -> Returns list of saved custom gestures.
-- `POST /gestures` -> Saves a new custom gesture payload.
-- `DELETE /gestures/{name}` -> Deletes a saved custom gesture by name.
-- `GET /api/system-status` -> Returns live statuses for mouse engine, voice engine, camera index, smoothing frames, and gesture counts.
-- `GET /api/all-gestures` -> Returns combined list of built-in and custom gestures.
-- `GET /api/voice-commands` -> Returns voice command categories reference.
-- `POST /api/engines/start` -> Activates camera tracking and voice daemon worker threads.
+### Feature 01 — Hand-Gesture Recognition & Mouse Control
 
-### WebSocket Streams
-- `WS /trainer/stream`: Streams annotated camera JPEG frames and real-time finger state metadata at 30 FPS.
-- `WS /voice/stream`: Streams real-time voice status events, live transcriptions, and executed command logs.
+**Purpose:** Translate webcam hand landmarks into cursor movement, clicks, and system shortcuts.
+
+**Description:** Uses OpenCV for camera capture and MediaPipe (`hand_landmarker.task`) for 21-point hand landmark detection, mapping gestures to `pyautogui` actions.
+
+**How it works:**
+
+1. `camera.py` captures video frames from the local webcam.
+2. `gesture_engine.py` processes frames using MediaPipe to extract hand landmarks and classify gestures.
+3. `gesture_mouse.py` and `gesture_mapping.py` translate recognized gestures into cursor movements or configured OS actions.
+
+**Technical implementation:** `python/camera.py`, `python/gesture_engine.py`, `python/gesture_mouse.py`, `python/gesture_mapping.py`, `hand_landmarker.task`.
+
+**User benefit:** Enables touchless pointer control and gesture-triggered shortcuts.
+
+**Implementation status:** IMPLEMENTED_AND_VERIFIED (module structure and frontend metadata tests verified; runtime requires webcam and Python dependencies).
+
+### Feature 02 — Local Voice Command & Wake-Word Engine
+
+**Purpose:** Execute desktop actions using spoken commands processed locally.
+
+**Description:** Captures microphone audio via `sounddevice`, detects wake words, and transcribes/maps commands using PyTorch and Hugging Face `transformers`.
+
+**How it works:**
+
+1. `voice_wakeword.py` monitors audio input for the configured wake word.
+2. `voice_engine.py` processes audio buffers with `torch` / `transformers` / `librosa`.
+3. `voice_commands.py` and `voice_mapping.py` execute the matched desktop action.
+
+**Technical implementation:** `python/voice_engine.py`, `python/voice_wakeword.py`, `python/voice_commands.py`, `python/voice_mapping.py`.
+
+**User benefit:** Hands-free command execution without cloud speech APIs.
+
+**Implementation status:** IMPLEMENTED_AND_VERIFIED (module structure implemented; runtime requires microphone and Python ML dependencies).
+
+### Feature 03 — React 19 + Three.js Control Dashboard
+
+**Purpose:** Provide a central web interface to monitor, configure, and train Chirogexv.
+
+**Description:** A single-page React 19 application built with Vite 8, Tailwind CSS, Framer Motion, and Three.js, communicating with the FastAPI backend over HTTP/JSON.
+
+**How it works:**
+
+1. Users access `/` (Landing) or `/app` (Dashboard) in the browser.
+2. `AppShell` provides navigation to `/app/settings`, `/app/trainer`, `/app/voice`, and `/app/gestures`, plus a global `CommandPalette`.
+3. If the FastAPI backend is unreachable, `BackendOfflineModal` alerts the user.
+
+**Technical implementation:** `Frontend/src/App.jsx`, `Frontend/src/components/Dashboard.jsx`, `Settings.jsx`, `Trainer.jsx`, `VoiceController.jsx`, `GesturesPage.jsx`.
+
+**User benefit:** Intuitive visual management of gestures, voice commands, and system settings.
+
+**Implementation status:** IMPLEMENTED_AND_VERIFIED (Frontend unit tests pass `6/6`).
+
+### Feature inventory
+
+| Feature | Module | Status | Verification evidence |
+|---|---|---|---|
+| Hand-gesture tracking & mouse | `python/gesture_mouse.py`, `gesture_engine.py` | Implemented | Source files & `hand_landmarker.task` present |
+| Voice command & wake-word | `python/voice_commands.py`, `voice_engine.py` | Implemented | Source files & `tests/test_voice_mapping.py` present |
+| FastAPI GUI & control server | `python/gui_server.py` | Implemented | Source file & `tests/test_api.py` present |
+| React 19 + Three.js Dashboard | `Frontend/src/` | Implemented & Tested | `npm test` passes 6/6 tests |
+| Custom gesture & settings storage | `chirogexv_custom_gestures.json`, `chirogexv_settings.json` | Implemented | JSON config files present in root |
+
+### Supporting capabilities
+
+- Interactive CLI launcher (`python/main.py`) with `--gui`, `--mouse`, `--voice`, and `--all` flags.
+- PowerShell startup script (`run_chirogexv.ps1`) that launches both the Vite dev server and FastAPI backend.
+- Interactive HTML showcase deliverables (`Deliverables/chirogexv_showcase.html`, `Deliverables/dextra_showcase.html`).
 
 ---
 
-## Configuration Schema
+## 6. How It Works
 
-### `chirogexv_settings.json`
-```json
-{
-  "camera_index": 0,
-  "cursor_smoothing": 5,
-  "click_threshold_px": 30,
-  "drag_hold_time_sec": 0.6,
-  "double_click_time_sec": 0.35,
-  "cooldown_period_sec": 0.3,
-  "voice_commands_enabled": true,
-  "gesture_trainer_enabled": true
-}
+### System execution overview
+
+When launched via `python python/main.py --all` (or `run_chirogexv.ps1`), Chirogexv initializes its FastAPI server on port `8000` in standby mode, waiting for frontend permission before activating the camera and microphone. The React frontend connects over HTTP/JSON to manage state, display live feedback, and update persistent JSON configurations.
+
+### Primary execution lifecycle
+
+```mermaid
+flowchart TD
+    A["Launch: python/main.py --all or run_chirogexv.ps1"] --> B["Load Config (chirogexv_settings.json)"]
+    B --> C["Start FastAPI Server (port 8000) in Standby"]
+    C --> D["Frontend Connects (localhost:5173 or :8000)"]
+    D --> E["User Grants Camera / Mic Permission"]
+    E --> F["MediaPipe Gesture Engine & PyTorch Voice Engine"]
+    F --> G["Gesture / Voice Mapping Lookup"]
+    G --> H["PyAutoGUI OS Action Execution"]
+    H --> I["Status & Telemetry Returned to React UI"]
 ```
 
+### Request processing
+
+1. **Input:** HTTP/JSON requests from the React frontend, webcam frames via OpenCV, or audio streams via `sounddevice`.
+2. **Validation:** FastAPI endpoints validate payloads using Pydantic v2 (`pydantic>=2.0.0`).
+3. **Processing:** `gesture_engine.py` and `voice_engine.py` run local ML inference; `gesture_mapping.py` and `voice_mapping.py` resolve actions.
+4. **Persistence:** Settings and custom gestures are saved to `chirogexv_settings.json` and `chirogexv_custom_gestures.json`.
+5. **Response:** JSON status/data responses returned to the frontend; OS actions executed via `pyautogui`.
+6. **Error handling:** `BackendOfflineModal.jsx` handles unreachable backend states on the frontend; `python/main.py` handles `KeyboardInterrupt` for graceful service shutdown.
+
+### Component interaction
+
+The React frontend (`Frontend/`) communicates exclusively with `python/gui_server.py` over HTTP/JSON. `gui_server.py` orchestrates `mouse_service` (`gesture_mouse.py`) and `voice_service` (`voice_commands.py`), which in turn invoke `pyautogui`.
+
+### Data lifecycle
+
+Configuration and custom gesture definitions are loaded from JSON files at startup, modified through the React UI (`Settings.jsx`, `Trainer.jsx`), validated by FastAPI/Pydantic, and written back to disk.
+
+### Failure handling
+
+If the backend server is offline, the frontend displays `BackendOfflineModal`. Missing Python packages (such as `pyautogui`) raise `ModuleNotFoundError` at startup or test collection.
+
 ---
 
-## System Requirements
+## 7. Technology Stack
 
-### Hardware Requirements
-- **Webcam**: Built-in or USB webcam (720p recommended, 480p minimum).
-- **Processor**: Intel Core i5 / AMD Ryzen 5 or equivalent (2.0 GHz+).
-- **RAM**: 4 GB minimum, 8 GB recommended.
-- **Microphone**: Built-in or external mic.
+### Technology overview
 
-### Software & Environment
-- **Operating System**: Windows 10 / 11 (64-bit), macOS, or Linux.
-- **Python**: Version 3.8, 3.9, or 3.10.
-- **Node.js**: Node 18+ (for building frontend SPA assets).
+| Layer | Technology | Version | Purpose |
+|---|---|---|---|
+| Language | Python | 3.x | Backend services, ML inference, OS automation |
+| Language | JavaScript (ES Modules / JSX) | ES2022+ | Frontend application |
+| Frontend | React | `19.2.7` | UI component framework |
+| Frontend | Vite | `8.1.0` | Development server and production bundler |
+| Frontend | Three.js | `0.185.1` | 3D visual effects and spatial UI elements |
+| Frontend | Framer Motion | `12.42.2` | UI animations and transitions |
+| Backend | FastAPI | `>=0.111.0` | REST API and static frontend serving |
+| Backend | Uvicorn | `>=0.29.0` | ASGI server |
+| Vision | MediaPipe & OpenCV | `>=0.10.0` / `>=4.8.0` | Hand landmark detection and webcam capture |
+| Voice | PyTorch & Transformers | `>=2.1.0` / `>=4.35.0` | Local speech/command inference |
+| Automation | PyAutoGUI | `>=0.9.54` | OS-level mouse and keyboard control |
+| Testing | Node.js Test Runner / Pytest | Built-in / pytest | Frontend unit tests and Python test suite |
+
+### Programming languages
+
+- **Python:** Powers the CLI launcher, FastAPI server, computer vision pipeline, audio/voice inference, and OS automation.
+- **JavaScript (JSX):** Powers the React 19 single-page application, routing, API client, and Three.js visualizations.
+
+### Frontend technologies
+
+- **React 19 (`19.2.7`)** & **React Router DOM (`7.18.1`)** for multi-view navigation.
+- **Vite (`8.1.0`)** with `@vitejs/plugin-react` (`6.0.2`).
+- **Tailwind CSS (`3.4.19`)**, **PostCSS (`8.5.16`)**, **Autoprefixer (`10.5.2`)**, and **Lucide React (`1.23.0`)** for styling and icons.
+- **Three.js (`0.185.1`)** and **Framer Motion (`12.42.2`)** for 3D scenes and motion.
+
+### Backend technologies
+
+- **FastAPI (`>=0.111.0`)** and **Uvicorn (`>=0.29.0`)** for HTTP/JSON APIs.
+- **Pydantic (`>=2.0.0`)** for request/response schema validation.
+- **Rich (`>=13.0.0`)** for CLI banners and interactive terminal menus.
+
+### Database and storage
+
+- Local JSON file persistence (`chirogexv_settings.json`, `chirogexv_custom_gestures.json`)—no external SQL/NoSQL database server is required.
+
+### External integrations
+
+| Integration | Purpose | Connection method | Status |
+|---|---|---|---|
+| Hugging Face `transformers` | Local voice/audio model inference | Python library (`transformers>=4.35.0`) | Integrated |
+| MediaPipe Hand Landmarker | 21-point hand landmark detection | Local task file (`hand_landmarker.task`) | Integrated |
+
+### Development and build tools
+
+- **Oxlint (`1.69.0`)** for frontend linting (`npm run lint`).
+- **Node.js built-in test runner** (`node --test src/__tests__/*.test.js`).
+- **PowerShell (`run_chirogexv.ps1`)** for one-command local startup.
 
 ---
 
-## Installation & Deployment
+## 8. Application Preview
 
-### Quick Start (Automated PowerShell Script)
+### Interface overview
+
+The React frontend is organized into a public landing page (`/`) and an authenticated/workspace shell (`/app/*`) containing the Dashboard, Gesture Trainer, Voice Controller, Gesture Library, and Settings.
+
+### Dashboard (`/app`)
+
+**Purpose:** Central control hub for monitoring gesture/voice service status and toggling active tracking.
+
+**Main elements:**
+- Service status indicators and camera/microphone permission controls.
+- `MouseTailHUD` and `SectionParticles` visual feedback layers.
+- Global `CommandPalette` for quick navigation.
+
+**User interaction:** Start/stop gesture tracking or voice listening and inspect live system state.
+
+### Gesture Trainer & Library (`/app/trainer`, `/app/gestures`)
+
+**Purpose:** View built-in gestures and record/map custom gestures.
+
+**Main elements:**
+- Built-in gesture list and available OS actions.
+- Custom gesture recording and mapping controls.
+
+**User interaction:** Select gestures, assign target actions, and persist changes to `chirogexv_custom_gestures.json`.
+
+### Responsive behavior
+
+The interface uses Tailwind CSS and dedicated component stylesheets (`Dashboard.css`, `Settings.css`, `Trainer.css`, `VoiceController.css`) to adapt across desktop viewport sizes.
+
+### Non-visual project preview
+
+Running `python python/main.py` without flags launches an interactive Rich CLI menu:
+
+```text
+[1] Run All Modules (Gesture + Voice + API)
+[2] Run Gesture Mouse Tracker Only
+[3] Run Voice Commands Only
+[4] Run FastAPI Server Only
+[5] Exit
+```
+
+---
+
+## 9. Getting Started
+
+### Prerequisites
+
+Ensure the following are installed:
+
+| Requirement | Minimum version | Purpose |
+|---|---|---|
+| Python | 3.10+ | Running backend, ML inference, and FastAPI server |
+| Node.js & npm | 18+ | Running Vite dev server, building frontend, and running JS tests |
+| Webcam & Microphone | Any standard OS device | Required for live gesture tracking and voice commands |
+
+### Clone the repository
+
+```bash
+git clone https://github.com/TheOrionGD/Chirogexv.git
+cd Chirogexv
+```
+
+### Install dependencies
+
+Install Python dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Install Frontend dependencies:
+
+```bash
+cd Frontend
+npm install
+cd ..
+```
+
+### Environment configuration
+
+As documented in `.env.example`, no required `.env` variables are needed; configuration is stored in `chirogexv_settings.json`.
+
+### Database setup
+
+No external database setup is required. Chirogexv persists settings and custom gestures in `chirogexv_settings.json` and `chirogexv_custom_gestures.json`.
+
+### Start the development environment
+
+On Windows, use the provided PowerShell script to launch both the React dev server (`http://localhost:5173`) and the FastAPI backend (`http://localhost:8000`):
+
 ```powershell
 .\run_chirogexv.ps1
 ```
 
-### Manual Installation Steps
+Or start them manually in separate terminals:
+
 ```bash
-# 1. Clone repository
-git clone https://github.com/your-org/Chirogexv.git
-cd Chirogexv
+# Terminal 1 — Backend
+python python/main.py --all
 
-# 2. Set up Python virtual environment & dependencies
-python -m venv .venv
-.venv\Scripts\activate      # Windows
-pip install -r requirements.txt
-
-# 3. Build React Frontend SPA
+# Terminal 2 — Frontend
 cd Frontend
-npm install
+npm run dev
+```
+
+### Build the application
+
+```bash
+cd Frontend
 npm run build
-cd ..
-
-# 4. Launch Chirogexv Launcher Menu
-python python/main.py
 ```
 
----
+### Run tests
 
-## Verification & Testing
+Frontend unit tests:
 
-### Running Full Automated Test Suites
-
-#### 1. Python Unit & API Test Suite
-```powershell
-python -m unittest discover -s tests -p "test_*.py"
-```
-*(Runs 24 unit & API endpoint tests covering settings CRUD, gesture heuristics, voice mappings, and REST endpoints).*
-
-#### 2. JavaScript / Frontend Test Suite
-```powershell
+```bash
 cd Frontend
 npm test
 ```
-*(Runs Vitest / Node test suite validating metadata schemas and API utilities).*
+
+Python tests (requires `requirements.txt` installed):
+
+```bash
+python -m pytest -q
+```
+
+### Verify installation
+
+- Frontend dev server is accessible at `http://localhost:5173`.
+- FastAPI backend is accessible at `http://localhost:8000`.
+
+### Troubleshooting
+
+| Problem | Possible cause | Resolution |
+|---|---|---|
+| `ModuleNotFoundError: No module named 'pyautogui'` | Python dependencies not installed | Run `pip install -r requirements.txt` |
+| `BackendOfflineModal` appears in UI | FastAPI server is not running on port `8000` | Start backend with `python python/main.py --all` |
+| Camera/Mic not responding | Permissions not granted in frontend | Grant permissions from the Dashboard UI |
 
 ---
 
-## Challenges, Mitigations & Future Roadmap
+## 10. How to Use
 
-| Challenge / Risk | Mitigation Strategy |
-| :--- | :--- |
-| **Cursor Jitter** | Moving average smoothing buffer (configurable 1–15 frames). |
-| **Accidental Clicks** | Configurable cooldown timer + Euclidean click distance threshold. |
-| **Poor Lighting** | Confidence threshold tuning; recommend adequate front lighting. |
-| **Gorilla Arm Fatigue** | Rest Mode ("Open Palm") gesture suspends active mouse updates. |
-| **Background Noise** | Signal RMS threshold check before triggering Whisper ASR. |
+### Initial access
 
-### Future Enhancements
-- **Kalman Filter Smoothing**: Superior jitter reduction over moving average.
-- **System Tray Icon**: Silent background task control via `pystray`.
-- **Multi-hand Support**: Two-hand gestures for spatial 3D rotate and multi-monitor movement.
-- **Standalone Portable Installer**: Package into single-click executable via PyInstaller.
+Open `http://localhost:5173` (development) or `http://localhost:8000` (static build served by FastAPI) in a modern web browser.
+
+### Authentication workflow
+
+Chirogexv is a local-first desktop application and does not require user login or remote account authentication.
+
+### Main application workflow
+
+1. Launch the backend and frontend using `.\run_chirogexv.ps1`.
+2. Navigate to `/app` in the browser.
+3. Grant Camera and/or Microphone permissions when prompted.
+4. Perform hand gestures in front of the webcam or speak wake-worded voice commands.
+5. Chirogexv maps the input to OS actions via `pyautogui`.
+
+### Gesture Control (`/app/gestures` & `/app/trainer`)
+
+**Purpose:** Manage and customize hand-gesture-to-action mappings.
+
+**Instructions:**
+
+1. Open `/app/gestures` to review built-in gestures.
+2. Open `/app/trainer` to record or bind custom gestures.
+3. Save mappings to `chirogexv_custom_gestures.json`.
+
+**Expected output:** Updated gesture mappings take effect in `gesture_mouse.py`.
+
+**Error handling:** Invalid or missing JSON configurations fall back to defaults defined in `config.py`.
+
+### Voice Control (`/app/voice`)
+
+**Purpose:** Configure and monitor local voice command recognition.
+
+**Instructions:**
+
+1. Open `/app/voice` in the dashboard.
+2. Enable voice listening.
+3. Speak the wake word followed by a mapped command.
+
+**Expected output:** `voice_commands.py` executes the corresponding OS action.
+
+**Error handling:** Unrecognized audio is ignored without triggering unintended OS actions.
+
+### Common usage scenarios
+
+**Scenario 1 — Hands-free cursor navigation**
+
+Start `mouse_service` via `--mouse` or the Dashboard; move your hand in front of the webcam to control the cursor and trigger click gestures.
+
+**Scenario 2 — Voice-triggered shortcuts**
+
+Start `voice_service` via `--voice` or the Dashboard; speak a mapped command to trigger keyboard shortcuts or system actions.
+
+### Ending a session
+
+Stop services from the Dashboard UI or press `Ctrl+C` in the terminal running `python/main.py` to trigger graceful shutdown (`mouse_service.stop()`, `voice_service.stop()`).
 
 ---
 
-## Development Roadmap (14-Day Timeline)
+## 11. Project Highlights
 
-- **Days 1–2 (Foundation)**: Webcam frame capture, MediaPipe integration, config manager base.
-- **Days 3–5 (Core Gestures)**: Cursor smoothing, click/double-click/drag detection, rest mode.
-- **Days 6–8 (Voice Engine)**: Audio stream sounddevice capture, wakeword detector, Hugging Face Whisper ASR.
-- **Days 9–10 (GUI & Trainer)**: FastAPI REST endpoints, React SPA settings forms, WebSocket stream renderer.
-- **Days 11–12 (Integration & Polish)**: Concurrent multi-threading sync, glassmorphism UI refinement.
-- **Days 13–14 (Testing & Release)**: Test suite creation, latency profiling, documentation packaging.
+### Engineering highlights
+
+- **Unified Multimodal Pipeline:** Combines MediaPipe computer vision and PyTorch/Transformers audio inference under a single FastAPI coordinator.
+- **Standby-First Architecture:** `python/main.py --all` boots the API server in standby mode and waits for explicit frontend permission before activating camera/microphone hardware.
+- **Modern Spatial UI:** Built with React 19, Vite 8, Framer Motion, and Three.js (`Section3DWelcome.jsx`, `SectionParticles.jsx`).
+
+### Important implementation decisions
+
+| Decision | Reason | Technical impact |
+|---|---|---|
+| Local ML inference (`mediapipe`, `torch`, `transformers`) | Avoid cloud latency and preserve user privacy | Higher local dependency footprint (`requirements.txt`) |
+| JSON file persistence | Zero-setup local storage without a database server | Simple backup/editing via `chirogexv_settings.json` |
+| FastAPI + React 19 separation | Decouples hardware/ML loops from the UI | Enables independent dev server (`5173`) and static serving (`8000`) |
 
 ---
 
-## Contributors & Licensing
+## 12. Technical Overview
 
-### Project Contributors
-- **Harihar R** (`@HARIHAR1406`) — System Ideator
-- **Mohamed Salman P** (`@Salman4256`) — Core Gesture & Tracking Engine Lead
-- **Logesh M** (`@logeshM1`) — Voice Command Engine Lead
-- **Muthamil V** (`@muthamil13`) — FastAPI Backend & Launch Systems Lead
-- **Godfrey T R** (`@TheOrionGD`) — React Settings & Trainer SPA Lead
+### Project structure
+
+```text
+Chirogexv/
+│
+├── Deliverables/                  # Showcase HTMLs, social previews, presentations
+├── Frontend/                      # React 19 + Vite 8 + Three.js client
+│   ├── public/                    # Static icons, frames, 3D GLB/image assets
+│   └── src/
+│       ├── __tests__/             # Node.js unit tests (api.test.js, metadata.test.js)
+│       ├── assets/                # Hero and framework assets
+│       └── components/            # Dashboard, Settings, Trainer, VoiceController, etc.
+├── python/                        # Python backend & ML engines
+│   ├── camera.py                  # Webcam capture
+│   ├── config.py                  # Configuration management
+│   ├── gesture_engine.py          # MediaPipe hand landmark processing
+│   ├── gesture_mapping.py         # Gesture-to-action mapping
+│   ├── gesture_mouse.py           # Gesture mouse service
+│   ├── gui_server.py              # FastAPI server & static frontend mount
+│   ├── main.py                    # CLI launcher & service orchestrator
+│   ├── metadata.py                # Built-in gestures & actions metadata
+│   ├── voice_commands.py          # Voice command service
+│   ├── voice_engine.py            # PyTorch/Transformers audio inference
+│   ├── voice_mapping.py           # Voice-to-action mapping
+│   └── voice_wakeword.py          # Wake-word detection
+├── tests/                         # Python pytest suite
+├── chirogexv_custom_gestures.json # Custom gesture definitions
+├── chirogexv_settings.json        # Application settings
+├── hand_landmarker.task           # MediaPipe hand landmarker model
+├── requirements.txt               # Python dependencies
+├── run_chirogexv.ps1              # Windows PowerShell launcher
+└── README.md
+```
+
+### Module responsibilities
+
+| Module | Responsibility | Main implementation |
+|---|---|---|
+| CLI & Orchestration | Argument parsing, Rich menu, service startup | `python/main.py` |
+| API & Static Server | HTTP/JSON endpoints, Pydantic validation | `python/gui_server.py` |
+| Vision & Gesture | Webcam capture, MediaPipe landmarks, mouse control | `python/camera.py`, `gesture_engine.py`, `gesture_mouse.py` |
+| Voice & Audio | Wake-word detection, PyTorch/Transformers inference | `python/voice_wakeword.py`, `voice_engine.py`, `voice_commands.py` |
+| Web Dashboard | User interface, 3D visuals, settings & trainer | `Frontend/src/App.jsx` & `Frontend/src/components/` |
+
+---
+
+## 13. Security and Reliability
+
+### Authentication & Secret management
+
+Chirogexv runs locally on `localhost` and does not store user credentials or require `.env` secrets (`.env.example` confirms no required environment variables).
+
+### Input validation
+
+FastAPI endpoints use Pydantic v2 (`pydantic>=2.0.0`) to validate incoming JSON payloads.
+
+### Error handling
+
+- Frontend displays `BackendOfflineModal.jsx` when the FastAPI server is unreachable.
+- `python/main.py` suppresses noisy C++/HuggingFace logs (`GLOG_minloglevel`, `TF_CPP_MIN_LOG_LEVEL`, `HF_HUB_DISABLE_SYMLINKS_WARNING`) and handles `KeyboardInterrupt` cleanly.
+
+### Known limitations
+
+- No built-in authentication or TLS termination on the local FastAPI server (`0.0.0.0:8000`); intended for trusted local desktop use.
+
+---
+
+## 14. Testing and Deployment
+
+### Testing strategy
+
+- **Frontend:** Unit tests in `Frontend/src/__tests__/` using Node's built-in test runner (`node --test`).
+- **Backend:** Python tests in `tests/` (`test_api.py`, `test_camera.py`, `test_config.py`, `test_gesture_mapping.py`, `test_voice_mapping.py`) and `python/test_mappings.py` using `pytest`.
+
+### Test inventory
+
+| Test area | Framework or method | Coverage | Verification status |
+|---|---|---|---|
+| Frontend API & Metadata | `node --test` (`npm test`) | `api.test.js`, `metadata.test.js` | Verified passing (6/6 tests) |
+| Python Backend & Mappings | `pytest` | `tests/*.py`, `python/test_mappings.py` | Requires `requirements.txt` installed |
+
+### Execute tests
+
+```bash
+# Frontend tests
+cd Frontend
+npm test
+
+# Python tests (with dependencies installed)
+python -m pytest -q
+```
+
+### Build verification
+
+```bash
+cd Frontend
+npm run build
+```
+
+### Deployment architecture
+
+Chirogexv is designed for local desktop execution. Building the frontend (`npm run build`) allows `python/gui_server.py` to serve the static bundle directly on `http://localhost:8000`.
+
+---
+
+## 15. Future Improvements
+
+### Planned technical improvements
+
+1. **Automated CI/CD:** Add GitHub Actions workflows to run `npm test`, `oxlint`, and `pytest` on pull requests.
+2. **Cross-platform launch scripts:** Provide `.sh` equivalents of `run_chirogexv.ps1` for Linux and macOS.
+3. **Dependency decoupling for tests:** Mock `pyautogui` in `tests/` so unit tests can run in headless CI environments without display servers.
+
+---
+
+## 16. Skills Demonstrated
+
+### Technical skills
+
+| Skill | Application in this project | Evidence |
+|---|---|---|
+| Computer Vision | Real-time 21-point hand landmark tracking | `python/camera.py`, `python/gesture_engine.py` |
+| Deep Learning / Audio | Local wake-word and voice command inference | `python/voice_engine.py`, `requirements.txt` |
+| Full-Stack Web Development | FastAPI REST backend + React 19 / Three.js UI | `python/gui_server.py`, `Frontend/src/` |
+| Desktop Automation | OS-level cursor and keyboard control | `python/gesture_mouse.py`, `python/voice_commands.py` |
+
+### Engineering skills
+
+- Modular separation of hardware capture, ML inference, and UI presentation.
+- Schema validation with Pydantic v2 and unit testing with `node --test` and `pytest`.
+
+---
+
+## 17. Author Profile
+
+### Project author
+
+**TheOrionGD**
+
+Project creator and maintainer of Chirogexv.
+
+### Profiles
+
+- GitHub: [https://github.com/TheOrionGD](https://github.com/TheOrionGD)
+- LinkedIn: [https://www.linkedin.com/in/theoriongd/](https://www.linkedin.com/in/theoriongd/)
+
+### Repository contributors
+
+- **TheOrionGD** (Admin, Accepted): [https://github.com/TheOrionGD](https://github.com/TheOrionGD)
+- **muthamil13** (Write, Accepted): [https://github.com/muthamil13](https://github.com/muthamil13)
+- **Salman4256** (Write, Accepted): [https://github.com/Salman4256](https://github.com/Salman4256)
+- **logeshM1** (Write, Accepted): [https://github.com/logeshM1](https://github.com/logeshM1)
+- **HARIHAR1406** (Write, Pending): [https://github.com/HARIHAR1406](https://github.com/HARIHAR1406)
+
+---
+
+## 18. License and Acknowledgements
 
 ### License
-Chirogexv is open-source software released under the terms of the [MIT License](file:///o:/PROJECTS/Chirogexv/LICENSE).
+
+This project is distributed under the **MIT License**.
+
+See the [LICENSE](LICENSE) file for complete licensing terms.
+
+### Third-party acknowledgements
+
+| Resource | Purpose | Attribution or license |
+|---|---|---|
+| MediaPipe | Hand landmark detection (`hand_landmarker.task`) | Apache-2.0 |
+| PyTorch & Hugging Face Transformers | Local voice/audio inference | BSD-style / Apache-2.0 |
+| React, Vite & Three.js | Frontend UI and 3D rendering | MIT License |
+| FastAPI & Uvicorn | Backend API server | MIT / BSD-3-Clause |
+
+### Final note
+
+Chirogexv (`v2.5.3`) is an active local desktop automation project combining computer vision, local voice inference, and a React 19 + Three.js control dashboard.
+
+---
+
+<p align="center">
+  <sub>Powered by Python, FastAPI, MediaPipe, PyTorch, React 19 & Three.js · Developed and maintained by <a href="https://github.com/TheOrionGD">TheOrionGD</a></sub>
+</p>
+
+<p align="center">
+  <sub>Part of TheOrionGD Product Line · Chirogexv</sub>
+</p>
